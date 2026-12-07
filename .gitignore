@@ -1,0 +1,10 @@
+# Java
+*.class
+out/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
